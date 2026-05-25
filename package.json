@@ -1,0 +1,22 @@
+{
+  "name": "vibe_coding-vs-sdd-project",
+  "version": "1.0.0",
+  "description": "This repository contains:\r 1. Vibe coded implementation\r 2. Spec Driven Development (SDD) implementation using OpenSpec",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/77aquib7-debug/todo-list-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/77aquib7-debug/todo-list-project/issues"
+  },
+  "homepage": "https://github.com/77aquib7-debug/todo-list-project#readme"
+}

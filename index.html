@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>Todo List</h1>
+        <p class="app-subtitle">Stay organized, one task at a time</p>
+      </header>
+
+      <div
+        id="status-message"
+        class="status-message"
+        role="status"
+        aria-live="polite"
+        hidden
+      ></div>
+
+      <form id="task-form" class="task-form" aria-label="Add a new task">
+        <label for="task-input" class="visually-hidden">New task</label>
+        <input
+          type="text"
+          id="task-input"
+          name="task"
+          placeholder="What needs to be done?"
+          autocomplete="off"
+          maxlength="500"
+        />
+        <button type="submit" class="btn btn-primary">Add</button>
+      </form>
+
+      <section class="task-section" aria-label="Tasks">
+        <p id="empty-state" class="empty-state">No tasks yet. Add one above!</p>
+        <ul id="task-list" class="task-list" hidden></ul>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
